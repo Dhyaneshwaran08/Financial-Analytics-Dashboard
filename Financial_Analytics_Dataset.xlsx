@@ -1,0 +1,28 @@
+Region Wise Sales,,,Sales Person Wise Sales,,,Customer Segment Wise Revenue,
+Row Labels,Sum of Sales,,Row Labels,Sum of Sales,,Row Labels,Sum of Sales
+Asia Pacific,203133.97,,Aditi Sharma,61748.28,,Consumer,214910.45
+Europe,209603.59,,Anna Kowalski,62475.62,,Corporate,197728.98
+Latin America,249747.28,,Carlos Rodriguez,77933.83,,Enterprise,199516.38
+Middle East & Africa,177343.24,,David Kim,78091.04,,Home Office,216572.13
+North America,219451.51,,Fatima Al-Farsi,67786.93,,Small Business,230551.65
+Grand Total,1059279.59,,Grace Okafor,76703.31,,Grand Total,1059279.59
+,,,James O'Brien,70467.11,,,
+Most Profitable Product Categories,,,John Mitchell,65128.6,,,
+Row Labels,Sum of Profit,,Liam Walsh,62846.35,,Average Sales Per Order,
+Apparel,35895.65,,Maria Garcia,69322.21,,Average of Sales,
+Electronics,119678.32,,Michael Brown,73290.12,,529.64,
+Food & Beverage,13333.41,,Priya Nair,81808.72,,,
+Furniture,229841.37,,Ravi Patel,75506.57,,Lowest Sales Transaction,
+Healthcare Products,84519.1,,Sarah Thompson,61563.02,,Min of Sales,
+Office Supplies,30556.81,,Wei Chen,74607.88,,6.08,
+Software,98037.48,,Grand Total,1059279.59,,,
+Grand Total,611862.14,,,,,Highest Revenue Earned,
+,,,Payment Method Wise Count,,,Max of Profit,
+,,,Row Labels,Count of Payment_Method,,1625.64,
+,,,Bank Transfer,347,,,
+,,,Cash,356,,,
+,,,Check,317,,,
+,,,Credit Card,318,,,
+,,,Digital Wallet,342,,,
+,,,PayPal,320,,,
+,,,Grand Total,2000,,,
