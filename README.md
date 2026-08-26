@@ -26,9 +26,9 @@ The dashboard presents key financial metrics through interactive visualizations,
 ## 📈 Dashboard Features
 
 - Key financial performance indicators
-- Revenue analysis
-- Expense analysis
-- Profit analysis
+- Total Sales and Profit by Month
+- Region wise Profit
+- Total Orders by Customer Segment
 - Category-wise financial analysis
 - Interactive charts and visualizations
 - Interactive filters and slicers
